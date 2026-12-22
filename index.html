@@ -2,35 +2,93 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OctoRoll: jiu jitsu training log and round timer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OctoRoll: jiu jitsu training log, round timer and techniques</title>
 <meta name="description" content="Your jiu jitsu training log, round timer and technique library.">
+<meta name="theme-color" content="#0d1638">
+<meta property="og:title" content="OctoRoll: jiu jitsu training log, round timer and techniques">
+<meta property="og:description" content="Your jiu jitsu training log, round timer and technique library.">
+<meta property="og:image" content="https://octoroll.app/icon.png">
 <link rel="icon" href="/favicon.png">
-<style>
-  body { margin: 0; font: 17px/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; background: #0d1638; color: #ffffff; }
-  main { max-width: 680px; margin: 0 auto; padding: 32px 22px 64px; }
-  header a { display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none; font-weight: 800; font-size: 22px; }
-  header img { width: 44px; height: 44px; border-radius: 10px; }
-  nav { display: flex; flex-wrap: wrap; gap: 18px; margin: 20px 0 36px; }
-  nav a, a { color: #ff7a1a; }
-  h1 { font-size: 38px; line-height: 1.15; margin: 0 0 8px; }
-  h2 { font-size: 21px; margin: 32px 0 6px; }
-  p, li { color: #b4bdd0; }
-  .updated { font-size: 15px; }
-  .hero { width: 120px; height: 120px; border-radius: 26px; margin-bottom: 20px; }
-  footer { margin-top: 56px; font-size: 14px; color: #b4bdd0; }
-</style>
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/display.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.className = 'js'</script>
 </head>
 <body>
+<header class="bar"><div class="wrap">
+<a class="brand" href="/"><img src="/icon.png" alt="">OctoRoll</a>
+<nav><a href="/#features" class="hide-sm">Features</a><a href="/#pricing" class="hide-sm">Pricing</a><a href="/support/">Support</a></nav>
+</div></header>
 <main>
-<header><a href="/"><img src="/icon.png" alt="">OctoRoll</a></header>
-<nav><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
-<img class="hero" src="/icon.png" alt="OctoRoll app icon">
-<h1>OctoRoll</h1>
-<p>Your jiu jitsu training log, round timer and technique library.</p>
-<p>Log every class and roll, run rounds with a timer built for the mats, and study techniques with your own notes. Coming soon to the App Store for iPhone.</p>
-<p>Learn techniques with a qualified coach, and tap early.</p>
-<footer>© 2026 Alexander Cekada · <a href="mailto:support@octoroll.app">support@octoroll.app</a></footer>
+<section class="hero"><div class="wrap">
+<div>
+<p class="eyebrow reveal">For jiu jitsu</p>
+<h1 class="display reveal d1">Every roll,<br><span>on the record.</span></h1>
+<p class="lede reveal d2">Log your classes, run your rounds and study your techniques, in one app made for the mats.</p>
+<div class="ctas reveal d3">
+<a class="btn main" href="#pricing">Coming soon to the App Store</a>
+<a class="btn ghost" href="#features">See inside</a>
+</div>
+<p class="note reveal d3">For iPhone. 3-day free trial.</p>
+</div>
+<div class="trio reveal d2" role="img" aria-label="Three OctoRoll screens: the technique library, the round timer and the training log">
+<div class="phone"><div class="screen"><img src="/shots/techniques.jpg" alt="" width="390" height="844"></div></div>
+<div class="phone"><div class="screen"><img src="/shots/timer.jpg" alt="" width="390" height="844"></div></div>
+<div class="phone"><div class="screen"><img src="/shots/log.jpg" alt="" width="390" height="844"></div></div>
+</div>
+</div></section>
+
+<div id="features"></div>
+<section class="feature"><div class="wrap">
+<div class="copy reveal">
+<p class="eyebrow">Log</p>
+<h2 class="display">See your training add up.</h2>
+<p>Every class, open mat and roll in a few taps. Your streak, mat hours and best weeks build themselves.</p>
+<ul><li>Sessions, mat hours and weeks in a row</li><li>Submissions landed and caught</li><li>Weekly goal and monthly focus</li></ul>
+</div>
+<div class="phone reveal d1"><div class="screen"><img src="/shots/log.jpg" alt="The OctoRoll log with sessions this month, mat hours and a weekly chart" loading="lazy" width="390" height="844"></div></div>
+</div></section>
+<section class="feature"><div class="wrap">
+<div class="copy reveal">
+<p class="eyebrow">Timer</p>
+<h2 class="display">Rounds that run themselves.</h2>
+<p>Presets for class rounds and every belt’s match length, or set your own. Loud, clear alerts, even with the screen locked.</p>
+<ul><li>Round, rest and countdown alerts</li><li>Full screen for the wall</li><li>Drills with timed reps</li></ul>
+</div>
+<div class="phone reveal d1"><div class="screen"><img src="/shots/timer.jpg" alt="The OctoRoll round timer with presets for each belt" loading="lazy" width="390" height="844"></div></div>
+</div></section>
+<section class="feature"><div class="wrap">
+<div class="copy reveal">
+<p class="eyebrow">Techniques</p>
+<h2 class="display">119 techniques to drill.</h2>
+<p>Takedowns, guards, sweeps, passes and submissions, with your own notes and video links. Mark each one as you learn it.</p>
+<ul><li>Filter by position, gi or no-gi</li><li>Your notes on every technique</li><li>Add your own</li></ul>
+</div>
+<div class="phone reveal d1"><div class="screen"><img src="/shots/techniques.jpg" alt="The OctoRoll technique library, filtered by position" loading="lazy" width="390" height="844"></div></div>
+</div></section>
+
+<div class="wrap grid">
+<div class="tile reveal d0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><h3>Works offline</h3><p>Everything lives on your phone. No signal on the mats? No problem.</p></div>
+<div class="tile reveal d1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8H7z"/></svg><h3>Backed up</h3><p>Sign in and your log syncs between your devices.</p></div>
+<div class="tile reveal d2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><h3>Private</h3><p>No ads, no tracking. Your data is never sold.</p></div>
+<div class="tile reveal d3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M5 9l7 1.5L19 9M12 10.5V15l-3 6M12 15l3 6"/></svg><h3>For everyone</h3><p>Works with VoiceOver and larger text sizes.</p></div>
+</div>
+
+<section class="pricing" id="pricing"><div class="wrap">
+<h2 class="display reveal">Simple pricing.</h2>
+<p class="reveal d1">Start with 3 days free. Cancel any time in your Apple ID settings.</p>
+<div class="plans">
+<div class="plan hi reveal d1"><span class="tag">3-day free trial</span><div class="price display">$7.99</div><small>a month after the trial</small></div>
+<div class="plan reveal d2"><span class="tag" style="background:var(--orange);color:var(--navy)">Best value</span><div class="price display">$49.99</div><small>a year</small></div>
+</div>
+<p class="safety reveal">OctoRoll is a study aid, not instruction. Learn techniques with a qualified coach, apply submissions slowly, and tap early.</p>
+</div></section>
 </main>
+<footer><div class="wrap">
+<span>© 2026 Alexander Cekada</span>
+<nav><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+</div></footer>
+<script src="/site.js" defer></script>
 </body>
 </html>

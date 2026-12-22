@@ -2,30 +2,27 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy policy · OctoRoll</title>
 <meta name="description" content="Your jiu jitsu training log, round timer and technique library.">
+<meta name="theme-color" content="#0d1638">
+<meta property="og:title" content="Privacy policy · OctoRoll">
+<meta property="og:description" content="Your jiu jitsu training log, round timer and technique library.">
+<meta property="og:image" content="https://octoroll.app/icon.png">
 <link rel="icon" href="/favicon.png">
-<style>
-  body { margin: 0; font: 17px/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; background: #0d1638; color: #ffffff; }
-  main { max-width: 680px; margin: 0 auto; padding: 32px 22px 64px; }
-  header a { display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none; font-weight: 800; font-size: 22px; }
-  header img { width: 44px; height: 44px; border-radius: 10px; }
-  nav { display: flex; flex-wrap: wrap; gap: 18px; margin: 20px 0 36px; }
-  nav a, a { color: #ff7a1a; }
-  h1 { font-size: 38px; line-height: 1.15; margin: 0 0 8px; }
-  h2 { font-size: 21px; margin: 32px 0 6px; }
-  p, li { color: #b4bdd0; }
-  .updated { font-size: 15px; }
-  .hero { width: 120px; height: 120px; border-radius: 26px; margin-bottom: 20px; }
-  footer { margin-top: 56px; font-size: 14px; color: #b4bdd0; }
-</style>
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" href="/display.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.className = 'js'</script>
 </head>
 <body>
+<header class="bar"><div class="wrap">
+<a class="brand" href="/"><img src="/icon.png" alt="">OctoRoll</a>
+<nav><a href="/#features" class="hide-sm">Features</a><a href="/#pricing" class="hide-sm">Pricing</a><a href="/support/">Support</a></nav>
+</div></header>
 <main>
-<header><a href="/"><img src="/icon.png" alt="">OctoRoll</a></header>
-<nav><a href="/support/">Support</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a></nav>
-<h1>Privacy policy</h1>
+<div class="wrap doc">
+<h1 class="display">Privacy policy</h1>
 <p class="updated">Last updated December 2026</p>
 <h2>Who we are</h2>
 <p>OctoRoll is a jiu jitsu training app made by Alexander Cekada, in New York, USA. You can reach us at support@octoroll.app.</p>
@@ -49,7 +46,12 @@
 <p>OctoRoll is meant for adults. It is not directed at children under 13, and we do not knowingly collect data from them.</p>
 <h2>Changes and contact</h2>
 <p>If this policy changes, we will update the date above and tell you in the app. Questions: support@octoroll.app.</p>
-<footer>© 2026 Alexander Cekada · <a href="mailto:support@octoroll.app">support@octoroll.app</a></footer>
+</div>
 </main>
+<footer><div class="wrap">
+<span>© 2026 Alexander Cekada</span>
+<nav><a href="/support/">Support</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/terms/">Terms</a></nav>
+</div></footer>
+<script src="/site.js" defer></script>
 </body>
 </html>
